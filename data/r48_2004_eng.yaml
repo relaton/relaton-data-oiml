@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc11-sc3
+        scheme: oiml-tc-path
+        notation: TC11/SC3
     abbreviation:
       content: OIML
 version:
@@ -74,8 +78,6 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Radiation thermometer
-  quantity_url: https://si-digital-framework.org/quantities/ITSC
   doi: 10.63493/r048.2004.en

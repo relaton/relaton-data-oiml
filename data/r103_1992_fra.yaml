@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC13
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc13
+        scheme: oiml-tc-path
+        notation: TC13
     abbreviation:
       content: OIML
 version:
@@ -69,7 +73,5 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  focus_area:
-  - Health
-  - Safety
+  focus_area: '["Health", "Safety"]'
   doi: 10.63493/r103.1992.fr

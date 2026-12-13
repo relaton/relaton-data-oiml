@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc3
+        scheme: oiml-tc-path
+        notation: TC8/SC3
     abbreviation:
       content: OIML
 language:
@@ -69,12 +73,8 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Liquid flow meter
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
-  oimlcs: true
+  focus_area: '["Trade"]'
   sustainability_framework: People, Prosperity
   doi: 10.63493/r117-1.2007.en

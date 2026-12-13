@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc3
+        scheme: oiml-tc-path
+        notation: TC8/SC3
     abbreviation:
       content: OIML
 language:
@@ -65,11 +69,7 @@ ext:
   scope: This Recommendation specifies the metrological and technical requirements
     applicable to dynamic measuring systems for quantities (volume or mass) of liquids
     other than water subject to legal metrology controls.
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Liquid flow meter
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
-  oimlcs: true
+  focus_area: '["Trade"]'
   sustainability_framework: People, Prosperity

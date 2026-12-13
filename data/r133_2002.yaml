@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc11-sc2
+        scheme: oiml-tc-path
+        notation: TC11/SC2
     abbreviation:
       content: OIML
 version:
@@ -88,6 +92,5 @@ ext:
   quantity: Temperature
   measuring_instrument: Thermometer
   focus_area: Health
-  oimlcs: true
   sustainability_framework: People
   doi: 10.63493/r133.2002.en

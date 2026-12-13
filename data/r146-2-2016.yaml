@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC8
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc8
+        scheme: oiml-tc-path
+        notation: TC17/SC8
     abbreviation:
       content: OIML
 language:
@@ -68,9 +72,6 @@ ext:
     transactions. It specifies accuracy requirements including maximum permissible
     errors (MPEs) for verification and other error limits for type evaluation tests.
   measuring_instrument: Protein measuring instrument
-  focus_area:
-  - Health
-  - Trade
-  oimlcs: true
+  focus_area: '["Health", "Trade"]'
   sustainability_framework: People, Prosperity
   doi: 10.63493/r146.2016.en

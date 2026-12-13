@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC13
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc13
+        scheme: oiml-tc-path
+        notation: TC13
     abbreviation:
       content: OIML
 version:
@@ -96,6 +100,5 @@ ext:
     (e.g. with or without protective grid).
   quantity: Sound intensity level
   measuring_instrument: Sound calibrator
-  oimlcs: true
   sustainability_framework: People
   doi: 10.63493/r102.1992.en

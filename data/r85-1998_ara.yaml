@@ -44,6 +44,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 language:
@@ -76,9 +80,6 @@ ext:
   doctype:
     content: translation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Level gauges
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
-  oimlcs: true
   doi: 10.63493/r085.1998.en

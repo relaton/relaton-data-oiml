@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC9
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9
+        scheme: oiml-tc-path
+        notation: TC9
     abbreviation:
       content: OIML
 version:
@@ -79,5 +83,4 @@ ext:
     It is intended to provide authorities with uniform means for determining the metrological
     characteristics of load cells used in measuring instruments which are subjected
     to metrological controls.
-  oimlcs: true
   doi: 10.63493/r060.1991.en

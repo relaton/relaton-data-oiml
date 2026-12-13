@@ -37,6 +37,10 @@ contributor:
       identifier:
       - content: TC13
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc13
+        scheme: oiml-tc-path
+        notation: TC13
     abbreviation:
       content: OIML
 language:
@@ -60,10 +64,6 @@ ext:
   scope: This Recommendation deals with pure-tone audiometers designed for use in
     determining hearing threshold levels by comparison with the standard reference
     threshold levels by means of psychoacoustic test methods.
-  quantity:
-    content: Sound intensity level
+  quantity: '{"content" => "Sound intensity level"}'
   measuring_instrument: Pure-tone audiometer
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/SOIL
-  oimlcs: true
+  focus_area: '["Health"]'

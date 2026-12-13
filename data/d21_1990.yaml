@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc15-sc1
+        scheme: oiml-tc-path
+        notation: TC15/SC1
     abbreviation:
       content: OIML
 version:
@@ -87,9 +91,6 @@ ext:
     control. It is intended to provide standardized requirements and testing procedures
     to evaluate the metrological and technical characteristics in a uniform and traceable
     way.
-  quantity:
-    content: Length
+  quantity: '{"content" => "Length"}'
   measuring_instrument: Taximeter
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/LENG
+  focus_area: '["Trade"]'

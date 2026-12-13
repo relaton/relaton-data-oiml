@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 version:
@@ -102,6 +106,5 @@ ext:
   quantity: Mass
   measuring_instrument: Automatic gravimetric filling instrument
   focus_area: Trade
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r061.2004.en

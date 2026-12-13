@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC6
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc6
+        scheme: oiml-tc-path
+        notation: TC6
     abbreviation:
       content: OIML
 version:
@@ -74,6 +78,5 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  focus_area:
-  - Trade
+  focus_area: '["Trade"]'
   doi: 10.63493/r087.2004.fr

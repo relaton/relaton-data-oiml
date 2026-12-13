@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc1
+        scheme: oiml-tc-path
+        notation: TC17/SC1
     abbreviation:
       content: OIML
 version:
@@ -75,6 +79,5 @@ ext:
     content: recommendation
   flavor: oiml
   measuring_instrument: Wood-moisture meter
-  focus_area:
-  - Trade
+  focus_area: '["Trade"]'
   doi: 10.63493/r092.1989.en

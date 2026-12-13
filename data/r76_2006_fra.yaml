@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc1
+        scheme: oiml-tc-path
+        notation: TC9/SC1
     abbreviation:
       content: OIML
 version:
@@ -74,9 +78,6 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Non-automatic weighing instrument
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
   doi: 10.63493/r076.2006.fr

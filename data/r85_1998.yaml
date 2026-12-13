@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 version:
@@ -93,6 +97,5 @@ ext:
     or without cooling or heating.
   quantity: Volume
   measuring_instrument: Level gauges
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r085.1998.en

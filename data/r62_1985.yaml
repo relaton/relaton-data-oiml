@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC10
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10
+        scheme: oiml-tc-path
+        notation: TC10
     abbreviation:
       content: OIML
 version:

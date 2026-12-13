@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC8
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc8
+        scheme: oiml-tc-path
+        notation: TC8/SC8
     abbreviation:
       content: OIML
 version:
@@ -74,10 +78,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Gas volume meter
-  focus_area:
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Safety"]'
   doi: 10.63493/r006.1989.en

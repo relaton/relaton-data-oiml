@@ -44,6 +44,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10-sc2
+        scheme: oiml-tc-path
+        notation: TC10/SC2
     abbreviation:
       content: OIML
 language:
@@ -78,8 +82,6 @@ ext:
     graduated in legal units of pressure, and in which the upper limit of the measuring
     range is between 0.06 MPa and 250 MPa for pressure gauges, and between- 0.1 MPa
     and zero for vacuum gauges.
-  quantity:
-    content: Pressure
+  quantity: '{"content" => "Pressure"}'
   measuring_instrument: Pressure gauge
-  quantity_url: https://si-digital-framework.org/quantities/PRES
   doi: 10.63493/r109.1993.en

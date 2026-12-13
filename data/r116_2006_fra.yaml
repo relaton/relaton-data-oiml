@@ -46,6 +46,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc16-sc2
+        scheme: oiml-tc-path
+        notation: TC16/SC2
     abbreviation:
       content: OIML
 version:
@@ -75,13 +79,8 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Amount of substance concentration
+  quantity: '{"content" => "Amount of substance concentration"}'
   measuring_instrument: Inductively coupled plasma atomic emission spectrometer
-  focus_area:
-  - Environment
-  - Health
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/AMSC
+  focus_area: '["Environment", "Health", "Safety"]'
   sustainability_framework: People, Planet
   doi: 10.63493/r116.2006.en

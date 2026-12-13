@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc7-sc3
+        scheme: oiml-tc-path
+        notation: TC7/SC3
     abbreviation:
       content: OIML
 version:
@@ -74,11 +78,6 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Area
-  focus_area:
-  - Health
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/AREA
-  oimlcs: true
+  quantity: '{"content" => "Area"}'
+  focus_area: '["Health", "Trade"]'
   doi: 10.63493/r136.2004.en

@@ -38,6 +38,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 language:
@@ -68,7 +72,5 @@ ext:
   scope: 'This Recommendation deals with standard graduated pipettes used by verification
     officers: (a) for testing capacity measures used by the public, for the measurement
     of volume of liquids; (b) or as auxiliary standards of capacity.'
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Pipette
-  quantity_url: https://si-digital-framework.org/quantities/VOLU

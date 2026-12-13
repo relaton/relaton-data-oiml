@@ -43,6 +43,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18-sc2
+        scheme: oiml-tc-path
+        notation: TC18/SC2
     abbreviation:
       content: OIML
 language:
@@ -70,9 +74,6 @@ ext:
   doctype:
     content: translation
   flavor: oiml
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Clinical thermometer
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/ITSC
+  focus_area: '["Health"]'

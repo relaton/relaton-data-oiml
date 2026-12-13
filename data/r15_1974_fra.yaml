@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC4
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc4
+        scheme: oiml-tc-path
+        notation: TC9/SC4
     abbreviation:
       content: OIML
 version:
@@ -74,10 +78,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Large volume scale
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
+  focus_area: '["Trade"]'
   sustainability_framework: Planet, Prosperity

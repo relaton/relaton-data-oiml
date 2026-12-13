@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18-sc1
+        scheme: oiml-tc-path
+        notation: TC18/SC1
     abbreviation:
       content: OIML
 language:
@@ -67,6 +71,5 @@ ext:
     for non-invasive mechanical sphygmomanometers and their accessories which, by
     means of an inflatable cuff, are used for the non-invasive measurement of arterial
     blood pressure.
-  focus_area:
-  - Safety
+  focus_area: '["Safety"]'
   doi: 10.63493/r016.2002.en

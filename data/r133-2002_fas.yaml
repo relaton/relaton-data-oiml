@@ -43,6 +43,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc11-sc2
+        scheme: oiml-tc-path
+        notation: TC11/SC2
     abbreviation:
       content: OIML
 language:
@@ -75,11 +79,7 @@ ext:
     as reference or working temperature standards. The thermometers are graduated
     in degrees Celsius and divided into six accuracy classes that apply to thermometers
     operating within the temperature range of –200 °C to +500 °C.
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Thermometer
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/ITSC
-  oimlcs: true
+  focus_area: '["Health"]'
   doi: 10.63493/r133.2002.en

@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC7
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc7
+        scheme: oiml-tc-path
+        notation: TC8/SC7
     abbreviation:
       content: OIML
 language:
@@ -66,9 +70,6 @@ ext:
     or principle that is used to measure the quantity of gas that has passed through
     the meter at operating conditions. The quantity of gas can be expressed in units
     of volume or mass.
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Gas Meter
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
   sustainability_framework: People, Prosperity

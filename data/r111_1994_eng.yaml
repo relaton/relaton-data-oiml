@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc3
+        scheme: oiml-tc-path
+        notation: TC8/SC3
     abbreviation:
       content: OIML
 version:
@@ -83,9 +87,6 @@ ext:
     metrological requirements for weights which are used: 1) for the verification
     of weighing instruments; 2) for the verification of weights of a lower class of
     accuracy; 3) with weighing instruments.'
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Weight
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
   doi: 10.63493/r111.1994.en

@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC18
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18
+        scheme: oiml-tc-path
+        notation: TC18
     abbreviation:
       content: OIML
 version:
@@ -69,12 +73,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Work
+  quantity: '{"content" => "Work"}'
   measuring_instrument: Ergometer
-  focus_area:
-  - Health
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/WORK
-  oimlcs: true
+  focus_area: '["Health", "Safety"]'
   doi: 10.63493/r128.2000.en

@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC13
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc13
+        scheme: oiml-tc-path
+        notation: TC13
     abbreviation:
       content: OIML
 language:
@@ -59,11 +63,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Sound intensity level
+  quantity: '{"content" => "Sound intensity level"}'
   measuring_instrument: Speech audiometer
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/SOIL
-  oimlcs: true
+  focus_area: '["Health"]'
   sustainability_framework: People, Planet

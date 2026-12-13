@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC6
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc6
+        scheme: oiml-tc-path
+        notation: TC8/SC6
     abbreviation:
       content: OIML
 version:
@@ -74,9 +78,6 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Dynamic volume measuring device
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
-  oimlcs: true
   doi: 10.63493/r081.1998.en

@@ -75,6 +75,41 @@ RSpec.describe OimlFetcher::PublicationFetcher do
     author = work["contributor"].find { |c| c["role"].first["type"] == "author" }
     expect(author["organization"]["subdivision"].first["identifier"].first["content"])
       .to eq("TC7")
+    # relaton/relaton#681: the deepest subdivision names its register unit.
+    expect(author["organization"]["subdivision"].last["unit_ref"]).to eq(
+      "ref" => "https://relaton.org/units/oiml/tc7",
+      "scheme" => "oiml-tc-path",
+      "notation" => "TC7",
+    )
+  end
+
+  describe "#subdivisions_for (relaton/relaton#681)" do
+    let(:fetcher) do
+      described_class.new(
+        data_dir: dir, types: [], statuses: [],
+        yaml_store: store, http_backend: fake_http,
+      )
+    end
+
+    it "keeps the full TC/SC path in the unit_ref notation and slugs the ref" do
+      subs = fetcher.send(:subdivisions_for, "TC8/SC1/p12")
+
+      expect(subs.map { |s| s["identifier"].first["content"] }).to eq(%w[TC8 SC1 p12])
+      expect(subs.last["type"]).to eq("project-group")
+      expect(subs.last["name"].first["content"]).to eq("Project Group 12")
+      expect(subs.last["unit_ref"]).to eq(
+        "ref" => "https://relaton.org/units/oiml/tc8-sc1-p12",
+        "scheme" => "oiml-tc-path",
+        "notation" => "TC8/SC1/p12",
+      )
+      expect(subs.first).not_to have_key("unit_ref")
+    end
+
+    it "emits no unit_ref for a title outside the TC/SC vocabulary" do
+      subs = fetcher.send(:subdivisions_for, "Working Group on Standardization")
+
+      expect(subs.last).not_to have_key("unit_ref")
+    end
   end
 
   it "raises KeyError on unknown idStatus (no silent fallback)" do

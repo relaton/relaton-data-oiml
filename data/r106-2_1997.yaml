@@ -49,6 +49,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 version:
@@ -97,11 +101,7 @@ ext:
   scope: This International Recommendation specifies the requirements and test methods
     for automatic rail-weighbridges, hereinafter referred to as "instruments", which
     are used to determine the mass of railway vehicles when they are weighed in motion.
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Automatic rail-weighbridge
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
+  focus_area: '["Trade"]'
   doi: 10.63493/r106.1997.en

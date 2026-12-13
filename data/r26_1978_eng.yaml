@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18-sc5
+        scheme: oiml-tc-path
+        notation: TC18/SC5
     abbreviation:
       content: OIML
 version:
@@ -74,10 +78,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Medical syringe
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Health"]'
   doi: 10.63493/r026.1978.en

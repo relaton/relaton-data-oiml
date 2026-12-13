@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc1
+        scheme: oiml-tc-path
+        notation: TC17/SC1
     abbreviation:
       content: OIML
 version:
@@ -90,6 +94,5 @@ ext:
     meters used in commercial transactions of cereal grains and oilseeds.
   measuring_instrument: Sound level meter
   focus_area: Trade
-  oimlcs: true
   sustainability_framework: People, Planet, Prosperity
   doi: 10.63493/r059.1984.en

@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18-sc1
+        scheme: oiml-tc-path
+        notation: TC18/SC1
     abbreviation:
       content: OIML
 version:
@@ -74,11 +78,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Pressure
+  quantity: '{"content" => "Pressure"}'
   measuring_instrument: Sphygmomanometer
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/PRES
-  oimlcs: true
+  focus_area: '["Health"]'
   doi: 10.63493/r149.2020.en

@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc3-sc3
+        scheme: oiml-tc-path
+        notation: TC3/SC3
     abbreviation:
       content: OIML
 version:
@@ -76,7 +80,5 @@ ext:
   doctype:
     content: document
   flavor: oiml
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Pyrometer
-  quantity_url: https://si-digital-framework.org/quantities/ITSC

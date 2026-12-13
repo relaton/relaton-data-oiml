@@ -46,6 +46,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc16-sc3
+        scheme: oiml-tc-path
+        notation: TC16/SC3
     abbreviation:
       content: OIML
 version:
@@ -80,13 +84,8 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Amount of substance concentration
+  quantity: '{"content" => "Amount of substance concentration"}'
   measuring_instrument: Gas chromatograph
-  focus_area:
-  - Environment
-  - Health
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/AMSC
+  focus_area: '["Environment", "Health", "Safety"]'
   sustainability_framework: People, Planet
   doi: 10.63493/r082.1989.fr

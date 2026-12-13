@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 version:
@@ -100,6 +104,5 @@ ext:
   quantity: Mass
   measuring_instrument: Scale
   focus_area: Health
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r134.2006.en

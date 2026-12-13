@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC4
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc7-sc4
+        scheme: oiml-tc-path
+        notation: TC7/SC4
     abbreviation:
       content: OIML
 version:
@@ -79,11 +83,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Length
+  quantity: '{"content" => "Length"}'
   measuring_instrument: Taximeter
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/LENG
-  oimlcs: true
+  focus_area: '["Trade"]'
   sustainability_framework: People, Prosperity

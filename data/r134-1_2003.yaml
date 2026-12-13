@@ -50,6 +50,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 version:
@@ -100,12 +104,7 @@ ext:
     to as "WIM instruments" that are used to determine the vehicle mass, the axle
     loads, and if applicable the axle-group loads of road vehicles when the vehicles
     are weighed in motion.
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Scale
-  focus_area:
-  - Health
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
+  focus_area: '["Health", "Trade"]'
   doi: 10.63493/r134.2003.en

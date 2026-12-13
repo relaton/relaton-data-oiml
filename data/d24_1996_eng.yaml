@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc11-sc3
+        scheme: oiml-tc-path
+        notation: TC11/SC3
     abbreviation:
       content: OIML
 version:
@@ -74,8 +78,5 @@ ext:
   doctype:
     content: document
   flavor: oiml
-  quantity:
-    content: Length
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/LENG
+  quantity: '{"content" => "Length"}'
+  focus_area: '["Health"]'

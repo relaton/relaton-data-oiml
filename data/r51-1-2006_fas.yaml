@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 language:
@@ -77,11 +81,7 @@ ext:
   scope: This International Recommendation specifies the metrological and technical
     requirements and test procedures for automatic catchweighing instruments (catchweighers),
     hereinafter called "instruments", that are subject to national metrological control.
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Automatic catchweigher
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
+  focus_area: '["Trade"]'
   doi: 10.63493/r051.2006.en

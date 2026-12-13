@@ -215,7 +215,16 @@ module OimlFetcher
     end
 
     def subdivisions_for(sc_title)
-      sc_title.split("/").map { |code| subdivision_for(code) }
+      subs = sc_title.split("/").map { |code| subdivision_for(code) }
+      if !subs.empty? && sc_title.match?(/\ATC\d+(?:\/SC\d+)?(?:\/p\d+)?\z/i)
+        slug = sc_title.downcase.tr("/", "-")
+        subs.last["unit_ref"] = {
+          "ref" => "https://relaton.org/units/oiml/#{slug}",
+          "scheme" => "oiml-tc-path",
+          "notation" => sc_title,
+        }
+      end
+      subs
     end
 
     def subdivision_for(code)
@@ -230,6 +239,12 @@ module OimlFetcher
           "name" => [{ "content" => "Subcommittee #{m[1]}" }],
           "identifier" => [{ "content" => code }],
           "type" => "subcommittee",
+        }
+      elsif (m = /^p(\d+)$/i.match(code))
+        {
+          "name" => [{ "content" => "Project Group #{m[1]}" }],
+          "identifier" => [{ "content" => code }],
+          "type" => "project-group",
         }
       else
         {

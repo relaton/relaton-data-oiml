@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC10
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10
+        scheme: oiml-tc-path
+        notation: TC10
     abbreviation:
       content: OIML
 version:
@@ -69,10 +73,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Pressure
+  quantity: '{"content" => "Pressure"}'
   measuring_instrument: Pressure gauge
-  focus_area:
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/PRES
+  focus_area: '["Safety"]'
   doi: 10.63493/r023.1975.en

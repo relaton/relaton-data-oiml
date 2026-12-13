@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 version:
@@ -69,10 +73,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Thermometer/mercury-in-glass
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/ITSC
+  focus_area: '["Health"]'
   doi: 10.63493/r004.1972.en

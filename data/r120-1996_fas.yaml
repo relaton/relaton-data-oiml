@@ -39,6 +39,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 language:
@@ -76,9 +80,6 @@ ext:
     (hereinafter called "measuring systems") are tested in order to verify that they
     comply with the relevant metrological requirements in the International Recommendation
     OIML R 117 Measuring systems for liquids other than water.
-  quantity:
-    content: Volume
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  quantity: '{"content" => "Volume"}'
+  focus_area: '["Trade"]'
   doi: 10.63493/r120.1996.en

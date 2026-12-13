@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC4
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc4
+        scheme: oiml-tc-path
+        notation: TC4
     abbreviation:
       content: OIML
 version:
@@ -69,9 +73,6 @@ ext:
   doctype:
     content: document
   flavor: oiml
-  quantity:
-    content: Pressure
+  quantity: '{"content" => "Pressure"}'
   measuring_instrument: Pressure gauge
-  focus_area:
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/PRES
+  focus_area: '["Safety"]'

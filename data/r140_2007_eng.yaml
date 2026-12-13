@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC7
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc7
+        scheme: oiml-tc-path
+        notation: TC8/SC7
     abbreviation:
       content: OIML
 version:
@@ -74,7 +78,5 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Mass
-  quantity_url: https://si-digital-framework.org/quantities/MASS
+  quantity: '{"content" => "Mass"}'
   doi: 10.63493/r140.2007.en

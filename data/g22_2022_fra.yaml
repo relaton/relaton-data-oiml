@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC12
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc12
+        scheme: oiml-tc-path
+        notation: TC12
     abbreviation:
       content: OIML
 version:

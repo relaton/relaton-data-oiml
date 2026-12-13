@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18-sc5
+        scheme: oiml-tc-path
+        notation: TC18/SC5
     abbreviation:
       content: OIML
 version:
@@ -84,9 +88,6 @@ ext:
     for general use. The Recommendation does not concern syringes for insulin, syringes
     for tuberculin or syringes with barrels of a substance other than glass, e.g.
     of plastic.
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Medical syringe
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Health"]'

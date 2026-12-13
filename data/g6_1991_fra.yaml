@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10-sc5
+        scheme: oiml-tc-path
+        notation: TC10/SC5
     abbreviation:
       content: OIML
 version:
@@ -74,9 +78,6 @@ ext:
   doctype:
     content: guide
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Gas volume meter
-  focus_area:
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Safety"]'

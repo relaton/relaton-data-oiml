@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc16-sc1
+        scheme: oiml-tc-path
+        notation: TC16/SC1
     abbreviation:
       content: OIML
 language:
@@ -81,14 +85,8 @@ ext:
     requirements with which such systems shall comply in order to meet the requirements
     for measurement results of the pollutant content in stationary source emissions
     within OIML Member States.
-  quantity:
-    content: Amount of substance concentration
+  quantity: '{"content" => "Amount of substance concentration"}'
   measuring_instrument: Gas chromatograph
-  focus_area:
-  - Environment
-  - Health
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/AMSC
-  oimlcs: true
+  focus_area: '["Environment", "Health", "Safety"]'
   sustainability_framework: People, Planet
   doi: 10.63493/r144.2013.en

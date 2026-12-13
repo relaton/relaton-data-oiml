@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC4
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10-sc4
+        scheme: oiml-tc-path
+        notation: TC10/SC4
     abbreviation:
       content: OIML
 version:
@@ -79,7 +83,5 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Force
-  quantity_url: https://si-digital-framework.org/quantities/FORC
+  quantity: '{"content" => "Force"}'
   doi: 10.63493/r065.2000.fr

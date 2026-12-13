@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 version:
@@ -74,9 +78,6 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Mass
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
+  quantity: '{"content" => "Mass"}'
+  focus_area: '["Trade"]'
   doi: 10.63493/r125.1998.fr

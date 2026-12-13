@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC7
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc7
+        scheme: oiml-tc-path
+        notation: TC17/SC7
     abbreviation:
       content: OIML
 version:
@@ -93,6 +97,5 @@ ext:
   quantity: Amount of substance concentration
   measuring_instrument: Evidential breath analyser
   focus_area: Trade
-  oimlcs: true
   sustainability_framework: People, Prosperity
   doi: 10.63493/r126.1998.en
