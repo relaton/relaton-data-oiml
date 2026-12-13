@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc7-sc1
+        scheme: oiml-tc-path
+        notation: TC7/SC1
     abbreviation:
       content: OIML
 version:
@@ -78,7 +82,5 @@ ext:
     called « instruments ») that is to say instruments (other than length measures)
     which determine the length of a line, wire, cable, tape, piece of cloth, strip,
     sheet or any other developable piece.
-  quantity:
-    content: Length
-  quantity_url: https://si-digital-framework.org/quantities/LENG
+  quantity: '{"content" => "Length"}'
   doi: 10.63493/r066.1985.en

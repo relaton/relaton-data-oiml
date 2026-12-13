@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc7-sc1
+        scheme: oiml-tc-path
+        notation: TC7/SC1
     abbreviation:
       content: OIML
 version:
@@ -83,8 +87,5 @@ ext:
   scope: 'This Recommendation applies to the "metre standard" used by Verification
     Officers for verifying: line, or end length, rigid measures, for which the maximum
     permissible error exceeds 300 micrometres per metre (i.e. 0.03 % in relative value).'
-  quantity:
-    content: Length
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/LENG
+  quantity: '{"content" => "Length"}'
+  focus_area: '["Health"]'

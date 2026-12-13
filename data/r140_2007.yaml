@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC7
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc7
+        scheme: oiml-tc-path
+        notation: TC8/SC7
     abbreviation:
       content: OIML
 version:

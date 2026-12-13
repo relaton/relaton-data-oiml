@@ -41,6 +41,10 @@ contributor:
       identifier:
       - content: TC3
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc3
+        scheme: oiml-tc-path
+        notation: TC3
     abbreviation:
       content: OIML
 version:

@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC7
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc7
+        scheme: oiml-tc-path
+        notation: TC8/SC7
     abbreviation:
       content: OIML
 version:
@@ -107,8 +111,5 @@ ext:
   quantity: Mass
   measuring_instrument: Compressed gaseous fuel measurement system
   focus_area: Trade
-  oimlcs: true
   sustainability_framework: People, Prosperity
   doi: 10.63493/r139.2014.en
-  high_priority: true
-  high_priority_source: https://www.oiml.org/en/publications/oiml-bulletin/2026-01/20260111

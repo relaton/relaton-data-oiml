@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 version:
@@ -69,7 +73,5 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Pipette
-  quantity_url: https://si-digital-framework.org/quantities/VOLU

@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC6
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc6
+        scheme: oiml-tc-path
+        notation: TC6
     abbreviation:
       content: OIML
 version:
@@ -78,7 +82,6 @@ ext:
     products with constant nominal content with respect to: a) the identity of the
     product; b) the name and place of business of the manufacturer, packer, distributor,
     importer or retailer and c) the net quantity of the product.'
-  focus_area:
-  - Trade
+  focus_area: '["Trade"]'
   sustainability_framework: People, Prosperity
   doi: 10.63493/r079.1997.en

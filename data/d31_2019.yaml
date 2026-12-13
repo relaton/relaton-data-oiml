@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc5-sc2
+        scheme: oiml-tc-path
+        notation: TC5/SC2
     abbreviation:
       content: OIML
 version:

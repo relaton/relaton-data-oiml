@@ -43,6 +43,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 language:
@@ -74,9 +78,6 @@ ext:
     called "tanks") are built for bulk liquid storage and may be used for the measurement
     of quantities (volume or mass) of liquid contained. When used for that measurement,
     they shall comply with the requirements of this Recommendation.
-  quantity:
-    content: Volume
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  quantity: '{"content" => "Volume"}'
+  focus_area: '["Trade"]'
   doi: 10.63493/r071.2008.en

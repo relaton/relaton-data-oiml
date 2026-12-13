@@ -41,6 +41,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 version:
@@ -70,9 +74,6 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Volume
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  quantity: '{"content" => "Volume"}'
+  focus_area: '["Trade"]'
   doi: 10.63493/r120.2010.fr

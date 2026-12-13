@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 language:
@@ -65,11 +69,7 @@ ext:
   scope: This International Recommendation specifies the metrological and technical
     requirements for arched chute weighers, that are subject to national metrological
     control.
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Automatic weighing instrument
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
+  focus_area: '["Trade"]'
   doi: 10.63493/r150.2020.en

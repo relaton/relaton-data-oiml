@@ -47,6 +47,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc16-sc1
+        scheme: oiml-tc-path
+        notation: TC16/SC1
     abbreviation:
       content: OIML
 version:
@@ -107,6 +111,5 @@ ext:
   quantity: Amount of substance concentration
   measuring_instrument: Gas chromatograph
   focus_area: Environment
-  oimlcs: true
   sustainability_framework: People, Planet
   doi: 10.63493/r144.2013.en

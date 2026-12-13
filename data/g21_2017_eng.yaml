@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC6
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc6
+        scheme: oiml-tc-path
+        notation: TC6
     abbreviation:
       content: OIML
 version:
@@ -69,9 +73,6 @@ ext:
   doctype:
     content: guide
   flavor: oiml
-  quantity:
-    content: Length
+  quantity: '{"content" => "Length"}'
   measuring_instrument: Taximeter
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/LENG
+  focus_area: '["Trade"]'

@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC12
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc12
+        scheme: oiml-tc-path
+        notation: TC12
     abbreviation:
       content: OIML
 version:
@@ -69,10 +73,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Energy
+  quantity: '{"content" => "Energy"}'
   measuring_instrument: Electrical energy meter
-  quantity_url: https://si-digital-framework.org/quantities/ENGY
-  oimlcs: true
   sustainability_framework: People, Planet, Prosperity
   doi: 10.63493/r046.2012.en

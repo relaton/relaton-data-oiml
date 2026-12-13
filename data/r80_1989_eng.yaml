@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 version:
@@ -84,11 +88,7 @@ ext:
     instruments subject to national metrological controls, and tankers whose effective
     volumes must be known in order to determine their maximum permissible filling
     loads for reasons of transport safety.
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Road and rail tanker with level gauging
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
-  oimlcs: true
+  focus_area: '["Trade"]'
   doi: 10.63493/r080.1989.en

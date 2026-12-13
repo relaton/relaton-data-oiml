@@ -46,6 +46,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc16-sc2
+        scheme: oiml-tc-path
+        notation: TC16/SC2
     abbreviation:
       content: OIML
 version:
@@ -81,8 +85,6 @@ ext:
     content: recommendation
   flavor: oiml
   measuring_instrument: Atomic absorption spectrometer
-  focus_area:
-  - Environment
-  - Health
+  focus_area: '["Environment", "Health"]'
   sustainability_framework: People, Planet
   doi: 10.63493/r100.1991.fr

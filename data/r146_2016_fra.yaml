@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC8
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc8
+        scheme: oiml-tc-path
+        notation: TC17/SC8
     abbreviation:
       content: OIML
 version:
@@ -75,9 +79,6 @@ ext:
     content: recommendation
   flavor: oiml
   measuring_instrument: Protein measuring instrument
-  focus_area:
-  - Health
-  - Trade
-  oimlcs: true
+  focus_area: '["Health", "Trade"]'
   sustainability_framework: People, Prosperity
   doi: 10.63493/r146.2016.en

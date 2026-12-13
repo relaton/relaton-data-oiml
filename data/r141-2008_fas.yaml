@@ -44,6 +44,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc11-sc3
+        scheme: oiml-tc-path
+        notation: TC11/SC3
     abbreviation:
       content: OIML
 language:
@@ -74,8 +78,6 @@ ext:
   scope: This Recommendation applies to general purpose thermographic instruments
     and specifies the procedure for their calibration, and also for their initial
     and subsequent verifications.
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Thermographic instruments
-  quantity_url: https://si-digital-framework.org/quantities/ITSC
   doi: 10.63493/r141.2008.en

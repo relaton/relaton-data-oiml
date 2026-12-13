@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc7-sc3
+        scheme: oiml-tc-path
+        notation: TC7/SC3
     abbreviation:
       content: OIML
 version:
@@ -95,5 +99,4 @@ ext:
     instruments".
   quantity: Area
   focus_area: Health
-  oimlcs: true
   doi: 10.63493/r136.2004.en

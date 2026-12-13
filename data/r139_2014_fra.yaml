@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC7
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc7
+        scheme: oiml-tc-path
+        notation: TC8/SC7
     abbreviation:
       content: OIML
 version:
@@ -79,12 +83,8 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Mass
+  quantity: '{"content" => "Mass"}'
   measuring_instrument: Compressed gaseous fuel measurement system
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/MASS
-  oimlcs: true
+  focus_area: '["Trade"]'
   sustainability_framework: People, Prosperity
   doi: 10.63493/r139.2014.en

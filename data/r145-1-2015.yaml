@@ -37,6 +37,10 @@ contributor:
       identifier:
       - content: TC18
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18
+        scheme: oiml-tc-path
+        notation: TC18
     abbreviation:
       content: OIML
 language:
@@ -63,11 +67,7 @@ ext:
     referring to applanation tonometers, which measure the force necessary to applanate
     the cornea over a given diameter using the flat contact side of a pressure body,
     this Recommendation covers the method developed by Hans Goldmann.
-  quantity:
-    content: Pressure
+  quantity: '{"content" => "Pressure"}'
   measuring_instrument: Tonometer
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/PRES
-  oimlcs: true
+  focus_area: '["Health"]'
   doi: 10.63493/r145.2015.en

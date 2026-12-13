@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc3
+        scheme: oiml-tc-path
+        notation: TC8/SC3
     abbreviation:
       content: OIML
 language:

@@ -44,6 +44,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10-sc2
+        scheme: oiml-tc-path
+        notation: TC10/SC2
     abbreviation:
       content: OIML
 language:
@@ -76,8 +80,6 @@ ext:
     measurement of the pressure (i.e. gauge pressure, or vacuum, or both) of liquids,
     vapours and gases by direct indication using a dial and a pointer (indicating
     instruments) or by continuous recording as a function of time (recording instruments).
-  quantity:
-    content: Pressure
+  quantity: '{"content" => "Pressure"}'
   measuring_instrument: Pressure gauge
-  quantity_url: https://si-digital-framework.org/quantities/PRES
   doi: 10.63493/r101.1991.en

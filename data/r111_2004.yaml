@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC3
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc3
+        scheme: oiml-tc-path
+        notation: TC9/SC3
     abbreviation:
       content: OIML
 version:
@@ -96,6 +100,5 @@ ext:
     of a lower accuracy class; with weighing instruments.'
   quantity: Mass
   measuring_instrument: Weight
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r111.2004.en

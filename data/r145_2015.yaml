@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC18
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc18
+        scheme: oiml-tc-path
+        notation: TC18
     abbreviation:
       content: OIML
 version:
@@ -99,6 +103,5 @@ ext:
   quantity: Pressure
   measuring_instrument: Tonometer
   focus_area: Health
-  oimlcs: true
   sustainability_framework: People
   doi: 10.63493/r145.2015.en

@@ -42,6 +42,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc5
+        scheme: oiml-tc-path
+        notation: TC8/SC5
     abbreviation:
       content: OIML
 language:
@@ -66,12 +70,8 @@ ext:
     meters for cold potable water and hot water flowing through a fully charged, closed
     conduit. These water meters incorporate devices which indicate the accumulated
     volume.
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Water meter
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
-  oimlcs: true
+  focus_area: '["Trade"]'
   sustainability_framework: People, Planet, Prosperity
   doi: 10.63493/r049.2024.en

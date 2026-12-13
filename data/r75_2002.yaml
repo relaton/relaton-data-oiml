@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC11
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc11
+        scheme: oiml-tc-path
+        notation: TC11
     abbreviation:
       content: OIML
 version:
@@ -95,6 +99,5 @@ ext:
     called the heat-conveying liquid.
   quantity: Heat
   measuring_instrument: Heat meter
-  oimlcs: true
   sustainability_framework: People, Planet, Prosperity
   doi: 10.63493/r075.2002.en

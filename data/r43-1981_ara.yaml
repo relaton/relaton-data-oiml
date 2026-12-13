@@ -38,6 +38,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 language:
@@ -65,9 +69,6 @@ ext:
   doctype:
     content: translation
   flavor: oiml
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Graduated glass flasks
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Trade"]'

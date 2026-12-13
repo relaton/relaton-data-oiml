@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc1
+        scheme: oiml-tc-path
+        notation: TC9/SC1
     abbreviation:
       content: OIML
 version:
@@ -97,8 +101,5 @@ ext:
     way.
   quantity: Mass
   measuring_instrument: Non-automatic weighing instrument
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r076.2006.en
-  high_priority: true
-  high_priority_source: https://www.oiml.org/en/publications/oiml-bulletin/2026-01/20260111

@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10-sc5
+        scheme: oiml-tc-path
+        notation: TC10/SC5
     abbreviation:
       content: OIML
 version:
@@ -83,9 +87,6 @@ ext:
   scope: This Recommendation prescribes the general requirements which all gas volume
     meters to which it applies shall meet. Additional requirements are prescribed
     in the OIML Recommendations particular to the type of gas volume meter concerned.
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Gas volume meter
-  focus_area:
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Safety"]'

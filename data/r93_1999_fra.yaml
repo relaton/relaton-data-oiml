@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC14
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc14
+        scheme: oiml-tc-path
+        notation: TC14
     abbreviation:
       content: OIML
 version:
@@ -69,11 +73,7 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Length
+  quantity: '{"content" => "Length"}'
   measuring_instrument: Focimeter
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/LENG
-  oimlcs: true
+  focus_area: '["Health"]'
   doi: 10.63493/r093.1999.fr

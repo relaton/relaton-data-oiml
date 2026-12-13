@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc2
+        scheme: oiml-tc-path
+        notation: TC9/SC2
     abbreviation:
       content: OIML
 version:
@@ -96,8 +100,5 @@ ext:
   quantity: Mass
   measuring_instrument: Automatic catchweigher
   focus_area: Trade
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r051.2006.en
-  high_priority: true
-  high_priority_source: https://www.oiml.org/en/publications/oiml-bulletin/2026-01/20260111

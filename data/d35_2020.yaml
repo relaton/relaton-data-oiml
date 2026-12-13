@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 version:
@@ -78,9 +82,6 @@ ext:
   scope: This Recommendation applies to material measures of lenght for general use,
     hereinafter called "measures". Further, this Recommendation specifies the technical,
     meterological and administrative conditions which are mandatory for these measures.
-  quantity:
-    content: Length
+  quantity: '{"content" => "Length"}'
   measuring_instrument: Material measure of length
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/LENG
+  focus_area: '["Trade"]'

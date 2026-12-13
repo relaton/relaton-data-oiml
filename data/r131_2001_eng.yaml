@@ -46,6 +46,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc15-sc2
+        scheme: oiml-tc-path
+        notation: TC15/SC2
     abbreviation:
       content: OIML
 version:
@@ -75,11 +79,8 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  quantity:
-    content: Energy
+  quantity: '{"content" => "Energy"}'
   measuring_instrument: Dosimeter
-  focus_area:
-  - Safety
-  quantity_url: https://si-digital-framework.org/quantities/ENGY
+  focus_area: '["Safety"]'
   sustainability_framework: People, Planet
   doi: 10.63493/r131.2001.en

@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc2
+        scheme: oiml-tc-path
+        notation: TC17/SC2
     abbreviation:
       content: OIML
 version:
@@ -82,10 +86,7 @@ ext:
   scope: This Recommendation applies to working automated refractometers powered by
     mains or battery, which have either just been manufactured, are in service, or
     which have just been repaired.
-  quantity:
-    content: Refractive Index
+  quantity: '{"content" => "Refractive Index"}'
   measuring_instrument: Refractometer
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/REFI
+  focus_area: '["Trade"]'
   doi: 10.63493/r142.2008.en

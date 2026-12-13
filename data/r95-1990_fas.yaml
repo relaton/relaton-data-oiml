@@ -43,6 +43,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 language:
@@ -74,9 +78,6 @@ ext:
     and measurement of liquid products in bulk, or for the storage and measurement
     of the fuel oil used by the ship herself, that are subject to the control of the
     National Service of Legal Metrology.
-  quantity:
-    content: Volume
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  quantity: '{"content" => "Volume"}'
+  focus_area: '["Trade"]'
   doi: 10.63493/r095.1990.en

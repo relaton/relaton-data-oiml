@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC9
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9
+        scheme: oiml-tc-path
+        notation: TC9
     abbreviation:
       content: OIML
 language:
@@ -64,5 +68,4 @@ ext:
   doctype:
     content: recommendation
   flavor: oiml
-  oimlcs: true
   doi: 10.63493/r060-2.2017.fr

@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC2
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc2
+        scheme: oiml-tc-path
+        notation: TC2
     abbreviation:
       content: OIML
 version:

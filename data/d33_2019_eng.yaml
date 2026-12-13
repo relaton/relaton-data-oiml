@@ -46,6 +46,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc17-sc5
+        scheme: oiml-tc-path
+        notation: TC17/SC5
     abbreviation:
       content: OIML
 version:

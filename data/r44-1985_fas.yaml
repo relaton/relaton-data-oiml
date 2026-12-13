@@ -43,6 +43,10 @@ contributor:
       identifier:
       - content: SC4
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc9-sc4
+        scheme: oiml-tc-path
+        notation: TC9/SC4
     abbreviation:
       content: OIML
 language:
@@ -75,8 +79,6 @@ ext:
     and to thermometers for use in alcoholometry. It sets out technical and metrological
     specifications for these instruments, in accordance with International Recommendation
     No. "22 International Alcoholometric Tables".
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Alcoholmeter, alcohol hydrometer
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
   doi: 10.63493/r044.1985.en

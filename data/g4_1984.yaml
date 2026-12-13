@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC5
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc10-sc5
+        scheme: oiml-tc-path
+        notation: TC10/SC5
     abbreviation:
       content: OIML
 version:
@@ -82,9 +86,6 @@ ext:
   flavor: oiml
   scope: The Recommendation applies to glass "volumetric flasks", where the nominal
     capacity is marked by a single gauge mark on the neck.
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Thermometer/mercury-in-glass
-  focus_area:
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/ITSC
+  focus_area: '["Health"]'

@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC1
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc1
+        scheme: oiml-tc-path
+        notation: TC1
     abbreviation:
       content: OIML
 version:
@@ -69,7 +73,5 @@ ext:
   doctype:
     content: guide
   flavor: oiml
-  quantity:
-    content: Temperature
+  quantity: '{"content" => "Temperature"}'
   measuring_instrument: Pyrometer
-  quantity_url: https://si-digital-framework.org/quantities/ITSC

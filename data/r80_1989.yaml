@@ -45,6 +45,10 @@ contributor:
       identifier:
       - content: SC1
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8-sc1
+        scheme: oiml-tc-path
+        notation: TC8/SC1
     abbreviation:
       content: OIML
 version:
@@ -92,6 +96,5 @@ ext:
   quantity: Volume
   measuring_instrument: Road and rail tanker with level gauging
   focus_area: Trade
-  oimlcs: true
   sustainability_framework: Prosperity
   doi: 10.63493/r080.1989.en

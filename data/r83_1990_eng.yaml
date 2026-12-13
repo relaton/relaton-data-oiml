@@ -46,6 +46,10 @@ contributor:
       identifier:
       - content: SC2
       type: subcommittee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc16-sc2
+        scheme: oiml-tc-path
+        notation: TC16/SC2
     abbreviation:
       content: OIML
 version:
@@ -85,12 +89,8 @@ ext:
     when used for measurements of water pollutants in carrying out pollution control
     programs and in assessing the quality of water as mandated by national laws and
     regulations.
-  quantity:
-    content: Amount of substance concentration
+  quantity: '{"content" => "Amount of substance concentration"}'
   measuring_instrument: Gas chromatograph
-  focus_area:
-  - Environment
-  - Health
-  quantity_url: https://si-digital-framework.org/quantities/AMSC
+  focus_area: '["Environment", "Health"]'
   sustainability_framework: People, Planet
   doi: 10.63493/r083.1990.en

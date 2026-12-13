@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC13
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc13
+        scheme: oiml-tc-path
+        notation: TC13
     abbreviation:
       content: OIML
 version:
@@ -81,6 +85,5 @@ ext:
     report format for pattern evaluation.
   quantity: Sound intensity level
   measuring_instrument: Sound level meter
-  oimlcs: true
   sustainability_framework: People, Prosperity
   doi: 10.63493/r058.1998.en

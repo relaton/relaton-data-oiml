@@ -40,6 +40,10 @@ contributor:
       identifier:
       - content: TC8
       type: technical-committee
+      unit_ref:
+        ref: https://relaton.org/units/oiml/tc8
+        scheme: oiml-tc-path
+        notation: TC8
     abbreviation:
       content: OIML
 version:
@@ -81,9 +85,6 @@ ext:
     flask. This Recommendation applies to new standard graduated flasks, intended
     for the replacement of flasks actually in use, or when new flasks are to be acquired
     as supplementary standards.
-  quantity:
-    content: Volume
+  quantity: '{"content" => "Volume"}'
   measuring_instrument: Graduated glass flasks
-  focus_area:
-  - Trade
-  quantity_url: https://si-digital-framework.org/quantities/VOLU
+  focus_area: '["Trade"]'
