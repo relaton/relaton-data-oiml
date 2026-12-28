@@ -25,7 +25,7 @@ gem "pubid", git: "https://github.com/metanorma/pubid.git",
 # runs `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
 # instead of `bundle exec ruby crawler.rb`. Index-only: the adapter rebuilds the
 # indexes and the record crawl (`exe/oiml-fetch`) is unchanged. Revert to roll back.
-gem "relaton-fetch", git: "https://github.com/relaton/relaton-fetch.git", branch: "main"
+gem "relaton-fetch", "~> 0.1", ">= 0.1.1"
 
 gem "thor",              "~> 1.3"
 gem "nokogiri"
