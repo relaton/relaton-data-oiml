@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-oiml",
   "workflow": "Crawler",
-  "run_id": "52154161060",
+  "run_id": "52410090712",
   "run_attempt": "1",
-  "source_revision": "c483858ceb1b0870a05d3df57b814bd1c06a78fa",
+  "source_revision": "0a712b097e83fa8f2b75cbedb493694b053da0c8",
   "crawler": "bundle exec relaton-fetch oiml",
-  "crawled_at": "2026-12-27T18:43:55Z"
+  "crawled_at": "2026-12-28T23:41:41Z"
 }
